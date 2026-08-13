@@ -1,0 +1,1229 @@
+{
+  "metaStatus": {
+    "regimeScore": 75,
+    "regimeState": "夏长·一阶/二阶导数共振",
+    "entropy": 0.11,
+    "entropyState": "低熵共振 (f'(t) 近5期速度 & f''(t) 近20期加速度)",
+    "varRisk": 1.7,
+    "recommendedPosition": 80,
+    "isFused": false,
+    "lastUpdated": "一阶/二阶导数实时推算 (Calculus f' & f'')"
+  },
+  "sectors": [
+    {
+      "id": "sec-deriv-1",
+      "name": "医疗研发外包",
+      "code": "801100",
+      "category": "申万三级行业",
+      "quadrant": "OFFENSIVE",
+      "x": 85,
+      "y": 85,
+      "volume": 38.9,
+      "changePct": 6.58,
+      "ret5d": 13.705972566121465,
+      "ret20d": 13.3,
+      "ret60d": 11.02,
+      "momentum": 99,
+      "acceleration": 3.27,
+      "hasBreakthrough": true,
+      "breakthroughDays": 6,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": 11.7,
+      "ma60OffsetPct": 6.6,
+      "safetyCushionPct": 12.4,
+      "currentPrice": 13271.42,
+      "alphaScore": 99.0,
+      "netInflow": 1645,
+      "orderBookImbalance": 2.18,
+      "winRate": 95.0,
+      "cyqPeaks": [
+        {
+          "price": 11217.82,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 11782.4,
+          "volume": 31,
+          "isPeak": false
+        },
+        {
+          "price": 12346.99,
+          "volume": 21,
+          "isPeak": false
+        },
+        {
+          "price": 12911.57,
+          "volume": 33,
+          "isPeak": true
+        },
+        {
+          "price": 13271.42,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 13476.15,
+          "volume": 11,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-2",
+      "name": "炼油化工",
+      "code": "801101",
+      "category": "申万三级行业",
+      "quadrant": "OFFENSIVE",
+      "x": 28,
+      "y": 77,
+      "volume": 39.2,
+      "changePct": 0.62,
+      "ret5d": 1.6455582300407297,
+      "ret20d": -13.16,
+      "ret60d": 11.16,
+      "momentum": 58,
+      "acceleration": 3.15,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -3.2,
+      "ma60OffsetPct": -1.1,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 3614.76,
+      "alphaScore": 73.6,
+      "netInflow": 197,
+      "orderBookImbalance": 2.14,
+      "winRate": 55.8,
+      "cyqPeaks": [
+        {
+          "price": 3360.08,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 3576.31,
+          "volume": 34,
+          "isPeak": true
+        },
+        {
+          "price": 3614.76,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 3792.53,
+          "volume": 33,
+          "isPeak": false
+        },
+        {
+          "price": 4008.76,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 4224.99,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-3",
+      "name": "其他小金属",
+      "code": "801102",
+      "category": "申万三级行业",
+      "quadrant": "OFFENSIVE",
+      "x": 52,
+      "y": 80,
+      "volume": 35.4,
+      "changePct": 1.3,
+      "ret5d": 6.054775720489428,
+      "ret20d": -12.59,
+      "ret60d": 9.35,
+      "momentum": 80,
+      "acceleration": 3.14,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -2.2,
+      "ma60OffsetPct": -4.0,
+      "safetyCushionPct": 0.6,
+      "currentPrice": 23244.81,
+      "alphaScore": 95.7,
+      "netInflow": 727,
+      "orderBookImbalance": 2.14,
+      "winRate": 71.2,
+      "cyqPeaks": [
+        {
+          "price": 21575.65,
+          "volume": 18,
+          "isPeak": false
+        },
+        {
+          "price": 23231.61,
+          "volume": 31,
+          "isPeak": true
+        },
+        {
+          "price": 23244.81,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 24887.58,
+          "volume": 28,
+          "isPeak": false
+        },
+        {
+          "price": 26543.56,
+          "volume": 18,
+          "isPeak": false
+        },
+        {
+          "price": 28199.53,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-4",
+      "name": "通信线缆及配套",
+      "code": "801103",
+      "category": "申万三级行业",
+      "quadrant": "OFFENSIVE",
+      "x": 85,
+      "y": 62,
+      "volume": 31.7,
+      "changePct": -0.19,
+      "ret5d": 8.981075462139644,
+      "ret20d": 7.09,
+      "ret60d": 65.85,
+      "momentum": 94,
+      "acceleration": 2.98,
+      "hasBreakthrough": true,
+      "breakthroughDays": 6,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": 9.0,
+      "ma60OffsetPct": 28.3,
+      "safetyCushionPct": 10.1,
+      "currentPrice": 7249.65,
+      "alphaScore": 98.4,
+      "netInflow": 1078,
+      "orderBookImbalance": 2.09,
+      "winRate": 81.4,
+      "cyqPeaks": [
+        {
+          "price": 4564.91,
+          "volume": 33,
+          "isPeak": true
+        },
+        {
+          "price": 5164.62,
+          "volume": 13,
+          "isPeak": false
+        },
+        {
+          "price": 5764.33,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 6364.04,
+          "volume": 25,
+          "isPeak": false
+        },
+        {
+          "price": 6963.75,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 7249.65,
+          "volume": 85,
+          "isCurrentPrice": true
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-5",
+      "name": "预加工食品",
+      "code": "801104",
+      "category": "申万三级行业",
+      "quadrant": "OFFENSIVE",
+      "x": 76,
+      "y": 83,
+      "volume": 26.8,
+      "changePct": 1.11,
+      "ret5d": 8.657784245069944,
+      "ret20d": 0.74,
+      "ret60d": 5.6,
+      "momentum": 93,
+      "acceleration": 2.84,
+      "hasBreakthrough": true,
+      "breakthroughDays": 6,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": 4.6,
+      "ma60OffsetPct": 2.3,
+      "safetyCushionPct": 6.4,
+      "currentPrice": 3584.24,
+      "alphaScore": 97.7,
+      "netInflow": 1039,
+      "orderBookImbalance": 2.05,
+      "winRate": 80.3,
+      "cyqPeaks": [
+        {
+          "price": 3231.69,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 3340.05,
+          "volume": 16,
+          "isPeak": false
+        },
+        {
+          "price": 3448.41,
+          "volume": 25,
+          "isPeak": false
+        },
+        {
+          "price": 3556.77,
+          "volume": 34,
+          "isPeak": true
+        },
+        {
+          "price": 3584.24,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 3665.13,
+          "volume": 20,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-6",
+      "name": "钛白粉",
+      "code": "801105",
+      "category": "申万三级行业",
+      "quadrant": "OSCILLATION",
+      "x": -26,
+      "y": 61,
+      "volume": 24.1,
+      "changePct": 0.75,
+      "ret5d": -0.0910241640710538,
+      "ret20d": -15.66,
+      "ret60d": -6.42,
+      "momentum": 49,
+      "acceleration": 0.05,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": true,
+      "oscillationRange": {
+        "min": 682.35,
+        "max": 882.8
+      },
+      "ma20OffsetPct": -7.1,
+      "ma60OffsetPct": -10.6,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 702.47,
+      "alphaScore": 41.1,
+      "netInflow": -11,
+      "orderBookImbalance": 1.22,
+      "winRate": 49.7,
+      "cyqPeaks": [
+        {
+          "price": 702.39,
+          "volume": 15,
+          "isPeak": false
+        },
+        {
+          "price": 702.47,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 742.49,
+          "volume": 15,
+          "isPeak": false
+        },
+        {
+          "price": 782.58,
+          "volume": 38,
+          "isPeak": true
+        },
+        {
+          "price": 822.66,
+          "volume": 21,
+          "isPeak": false
+        },
+        {
+          "price": 862.75,
+          "volume": 11,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-7",
+      "name": "能源及重型设备",
+      "code": "801106",
+      "category": "申万三级行业",
+      "quadrant": "OSCILLATION",
+      "x": -5,
+      "y": 13,
+      "volume": 40.1,
+      "changePct": 2.0,
+      "ret5d": -0.02812984737547793,
+      "ret20d": -8.54,
+      "ret60d": 5.71,
+      "momentum": 49,
+      "acceleration": -0.29,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": true,
+      "oscillationRange": {
+        "min": 2321.38,
+        "max": 2887.23
+      },
+      "ma20OffsetPct": -4.1,
+      "ma60OffsetPct": -3.5,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 2487.76,
+      "alphaScore": 43.0,
+      "netInflow": -3,
+      "orderBookImbalance": 1.11,
+      "winRate": 49.9,
+      "cyqPeaks": [
+        {
+          "price": 2377.97,
+          "volume": 13,
+          "isPeak": false
+        },
+        {
+          "price": 2487.76,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 2491.14,
+          "volume": 30,
+          "isPeak": false
+        },
+        {
+          "price": 2604.31,
+          "volume": 33,
+          "isPeak": true
+        },
+        {
+          "price": 2717.48,
+          "volume": 13,
+          "isPeak": false
+        },
+        {
+          "price": 2830.64,
+          "volume": 11,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-8",
+      "name": "半导体设备",
+      "code": "801107",
+      "category": "申万三级行业",
+      "quadrant": "OSCILLATION",
+      "x": 2,
+      "y": 61,
+      "volume": 18.7,
+      "changePct": 1.86,
+      "ret5d": 0.06480879909387338,
+      "ret20d": -3.35,
+      "ret60d": 8.33,
+      "momentum": 50,
+      "acceleration": 0.27,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": true,
+      "oscillationRange": {
+        "min": 39754.49,
+        "max": 50289.74
+      },
+      "ma20OffsetPct": -0.6,
+      "ma60OffsetPct": -4.5,
+      "safetyCushionPct": 2.0,
+      "currentPrice": 43509.93,
+      "alphaScore": 45.3,
+      "netInflow": 8,
+      "orderBookImbalance": 1.28,
+      "winRate": 50.2,
+      "cyqPeaks": [
+        {
+          "price": 40808.01,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 42915.07,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 43509.93,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 45022.11,
+          "volume": 21,
+          "isPeak": false
+        },
+        {
+          "price": 47129.17,
+          "volume": 30,
+          "isPeak": true
+        },
+        {
+          "price": 49236.21,
+          "volume": 18,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-9",
+      "name": "管材",
+      "code": "801108",
+      "category": "申万三级行业",
+      "quadrant": "OSCILLATION",
+      "x": -24,
+      "y": 37,
+      "volume": 17.9,
+      "changePct": 0.33,
+      "ret5d": -0.06720087500172953,
+      "ret20d": -6.14,
+      "ret60d": 2.47,
+      "momentum": 49,
+      "acceleration": -0.28,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": true,
+      "oscillationRange": {
+        "min": 4069.37,
+        "max": 4855.6
+      },
+      "ma20OffsetPct": -3.0,
+      "ma60OffsetPct": -4.6,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 4312.52,
+      "alphaScore": 41.5,
+      "netInflow": -8,
+      "orderBookImbalance": 1.12,
+      "winRate": 49.8,
+      "cyqPeaks": [
+        {
+          "price": 4147.99,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 4305.24,
+          "volume": 28,
+          "isPeak": false
+        },
+        {
+          "price": 4312.52,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 4462.49,
+          "volume": 11,
+          "isPeak": false
+        },
+        {
+          "price": 4619.73,
+          "volume": 31,
+          "isPeak": true
+        },
+        {
+          "price": 4776.98,
+          "volume": 21,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-10",
+      "name": "仪器仪表",
+      "code": "801109",
+      "category": "申万三级行业",
+      "quadrant": "OSCILLATION",
+      "x": 0,
+      "y": 37,
+      "volume": 24.0,
+      "changePct": 2.37,
+      "ret5d": 0.08485910804532781,
+      "ret20d": -6.22,
+      "ret60d": 2.49,
+      "momentum": 50,
+      "acceleration": -0.29,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": true,
+      "oscillationRange": {
+        "min": 4743.35,
+        "max": 5892.57
+      },
+      "ma20OffsetPct": -2.5,
+      "ma60OffsetPct": -6.7,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 5036.14,
+      "alphaScore": 45.7,
+      "netInflow": 10,
+      "orderBookImbalance": 1.11,
+      "winRate": 50.3,
+      "cyqPeaks": [
+        {
+          "price": 4858.27,
+          "volume": 11,
+          "isPeak": false
+        },
+        {
+          "price": 5036.14,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 5088.12,
+          "volume": 16,
+          "isPeak": false
+        },
+        {
+          "price": 5317.96,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 5547.8,
+          "volume": 25,
+          "isPeak": true
+        },
+        {
+          "price": 5777.65,
+          "volume": 25,
+          "isPeak": true
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-11",
+      "name": "光伏发电",
+      "code": "801110",
+      "category": "申万三级行业",
+      "quadrant": "DEFENSIVE",
+      "x": -85,
+      "y": -75,
+      "volume": 37.4,
+      "changePct": 0.56,
+      "ret5d": -12.370379118932318,
+      "ret20d": 3.62,
+      "ret60d": 21.62,
+      "momentum": 10,
+      "acceleration": -6.55,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -5.2,
+      "ma60OffsetPct": 4.9,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 1112.94,
+      "alphaScore": 30.0,
+      "netInflow": -1484,
+      "orderBookImbalance": 0.4,
+      "winRate": 30.0,
+      "cyqPeaks": [
+        {
+          "price": 937.02,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 1011.03,
+          "volume": 26,
+          "isPeak": true
+        },
+        {
+          "price": 1085.03,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 1112.94,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 1159.04,
+          "volume": 18,
+          "isPeak": false
+        },
+        {
+          "price": 1233.05,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-12",
+      "name": "配电设备",
+      "code": "801111",
+      "category": "申万三级行业",
+      "quadrant": "DEFENSIVE",
+      "x": -84,
+      "y": -85,
+      "volume": 19.0,
+      "changePct": 0.9,
+      "ret5d": -5.399095913117838,
+      "ret20d": -1.63,
+      "ret60d": 13.31,
+      "momentum": 23,
+      "acceleration": -6.06,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -6.6,
+      "ma60OffsetPct": 0.7,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 2864.96,
+      "alphaScore": 30.0,
+      "netInflow": -648,
+      "orderBookImbalance": 0.4,
+      "winRate": 31.1,
+      "cyqPeaks": [
+        {
+          "price": 2590.48,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 2775.24,
+          "volume": 36,
+          "isPeak": true
+        },
+        {
+          "price": 2864.96,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 2960.02,
+          "volume": 28,
+          "isPeak": false
+        },
+        {
+          "price": 3144.78,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 3329.56,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-13",
+      "name": "煤化工",
+      "code": "801112",
+      "category": "申万三级行业",
+      "quadrant": "DEFENSIVE",
+      "x": -41,
+      "y": -73,
+      "volume": 35.6,
+      "changePct": -1.11,
+      "ret5d": -2.9866417904090006,
+      "ret20d": 3.05,
+      "ret60d": 35.76,
+      "momentum": 35,
+      "acceleration": -5.69,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -6.1,
+      "ma60OffsetPct": 9.2,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 9110.02,
+      "alphaScore": 30.0,
+      "netInflow": -358,
+      "orderBookImbalance": 0.4,
+      "winRate": 39.5,
+      "cyqPeaks": [
+        {
+          "price": 7093.76,
+          "volume": 25,
+          "isPeak": false
+        },
+        {
+          "price": 7919.32,
+          "volume": 38,
+          "isPeak": true
+        },
+        {
+          "price": 8744.88,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 9110.02,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 9570.44,
+          "volume": 20,
+          "isPeak": false
+        },
+        {
+          "price": 10396.0,
+          "volume": 11,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-14",
+      "name": "园林工程",
+      "code": "801113",
+      "category": "申万三级行业",
+      "quadrant": "DEFENSIVE",
+      "x": -62,
+      "y": -85,
+      "volume": 38.0,
+      "changePct": 2.09,
+      "ret5d": -3.1514925069566866,
+      "ret20d": 13.61,
+      "ret60d": 26.31,
+      "momentum": 34,
+      "acceleration": -5.68,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": 0.9,
+      "ma60OffsetPct": 11.6,
+      "safetyCushionPct": 3.3,
+      "currentPrice": 6428.31,
+      "alphaScore": 30.0,
+      "netInflow": -378,
+      "orderBookImbalance": 0.4,
+      "winRate": 39.0,
+      "cyqPeaks": [
+        {
+          "price": 5244.12,
+          "volume": 28,
+          "isPeak": false
+        },
+        {
+          "price": 5553.76,
+          "volume": 34,
+          "isPeak": true
+        },
+        {
+          "price": 5863.4,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 6173.03,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 6428.31,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 6482.67,
+          "volume": 25,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-15",
+      "name": "LED",
+      "code": "801114",
+      "category": "申万三级行业",
+      "quadrant": "DEFENSIVE",
+      "x": -64,
+      "y": -62,
+      "volume": 39.3,
+      "changePct": 1.55,
+      "ret5d": -5.489522913465824,
+      "ret20d": -6.85,
+      "ret60d": 2.76,
+      "momentum": 22,
+      "acceleration": -5.65,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -9.9,
+      "ma60OffsetPct": -8.4,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 1888.48,
+      "alphaScore": 30.0,
+      "netInflow": -659,
+      "orderBookImbalance": 0.4,
+      "winRate": 30.8,
+      "cyqPeaks": [
+        {
+          "price": 1882.84,
+          "volume": 20,
+          "isPeak": false
+        },
+        {
+          "price": 1888.48,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 1979.12,
+          "volume": 15,
+          "isPeak": false
+        },
+        {
+          "price": 2075.41,
+          "volume": 33,
+          "isPeak": true
+        },
+        {
+          "price": 2171.69,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 2267.97,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-16",
+      "name": "锂电池",
+      "code": "801115",
+      "category": "申万三级行业",
+      "quadrant": "CHAOTIC",
+      "x": 1,
+      "y": -85,
+      "volume": 34.7,
+      "changePct": 0.88,
+      "ret5d": 0.6809485132704682,
+      "ret20d": 15.31,
+      "ret60d": 4.84,
+      "momentum": 53,
+      "acceleration": -4.22,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": 2.3,
+      "ma60OffsetPct": 7.1,
+      "safetyCushionPct": 4.5,
+      "currentPrice": 29192.29,
+      "alphaScore": 55.8,
+      "netInflow": 82,
+      "orderBookImbalance": 0.4,
+      "winRate": 52.4,
+      "cyqPeaks": [
+        {
+          "price": 25801.38,
+          "volume": 30,
+          "isPeak": true
+        },
+        {
+          "price": 26770.86,
+          "volume": 28,
+          "isPeak": false
+        },
+        {
+          "price": 27740.33,
+          "volume": 16,
+          "isPeak": false
+        },
+        {
+          "price": 28709.81,
+          "volume": 16,
+          "isPeak": false
+        },
+        {
+          "price": 29192.29,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 29679.29,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-17",
+      "name": "炭黑",
+      "code": "801116",
+      "category": "申万三级行业",
+      "quadrant": "CHAOTIC",
+      "x": 17,
+      "y": -70,
+      "volume": 15.1,
+      "changePct": 1.38,
+      "ret5d": 0.7871511948914673,
+      "ret20d": 0.43,
+      "ret60d": 2.39,
+      "momentum": 53,
+      "acceleration": -3.58,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -3.5,
+      "ma60OffsetPct": -2.6,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 3486.54,
+      "alphaScore": 58.5,
+      "netInflow": 94,
+      "orderBookImbalance": 0.4,
+      "winRate": 52.8,
+      "cyqPeaks": [
+        {
+          "price": 3403.56,
+          "volume": 31,
+          "isPeak": true
+        },
+        {
+          "price": 3486.54,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 3518.17,
+          "volume": 16,
+          "isPeak": false
+        },
+        {
+          "price": 3632.79,
+          "volume": 31,
+          "isPeak": true
+        },
+        {
+          "price": 3747.41,
+          "volume": 15,
+          "isPeak": false
+        },
+        {
+          "price": 3862.02,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-18",
+      "name": "非金属材料Ⅲ",
+      "code": "801117",
+      "category": "申万三级行业",
+      "quadrant": "CHAOTIC",
+      "x": -5,
+      "y": -61,
+      "volume": 18.0,
+      "changePct": 3.02,
+      "ret5d": 0.4482387637041936,
+      "ret20d": -3.64,
+      "ret60d": 17.77,
+      "momentum": 52,
+      "acceleration": -3.14,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -4.3,
+      "ma60OffsetPct": 2.9,
+      "safetyCushionPct": 0.5,
+      "currentPrice": 5051.11,
+      "alphaScore": 49.2,
+      "netInflow": 54,
+      "orderBookImbalance": 0.4,
+      "winRate": 51.6,
+      "cyqPeaks": [
+        {
+          "price": 4392.49,
+          "volume": 28,
+          "isPeak": false
+        },
+        {
+          "price": 4732.17,
+          "volume": 30,
+          "isPeak": true
+        },
+        {
+          "price": 5051.11,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 5071.84,
+          "volume": 18,
+          "isPeak": false
+        },
+        {
+          "price": 5411.52,
+          "volume": 16,
+          "isPeak": false
+        },
+        {
+          "price": 5751.2,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-19",
+      "name": "食品及饲料添加剂",
+      "code": "801118",
+      "category": "申万三级行业",
+      "quadrant": "CHAOTIC",
+      "x": 41,
+      "y": -66,
+      "volume": 19.0,
+      "changePct": 0.71,
+      "ret5d": 1.4319745984755017,
+      "ret20d": 1.86,
+      "ret60d": 17.2,
+      "momentum": 57,
+      "acceleration": -2.9,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -2.2,
+      "ma60OffsetPct": 4.9,
+      "safetyCushionPct": 0.6,
+      "currentPrice": 3069.93,
+      "alphaScore": 69.8,
+      "netInflow": 172,
+      "orderBookImbalance": 0.4,
+      "winRate": 55.0,
+      "cyqPeaks": [
+        {
+          "price": 2684.65,
+          "volume": 26,
+          "isPeak": false
+        },
+        {
+          "price": 2837.41,
+          "volume": 21,
+          "isPeak": false
+        },
+        {
+          "price": 2990.19,
+          "volume": 33,
+          "isPeak": true
+        },
+        {
+          "price": 3069.93,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 3142.95,
+          "volume": 13,
+          "isPeak": false
+        },
+        {
+          "price": 3295.73,
+          "volume": 10,
+          "isPeak": false
+        }
+      ]
+    },
+    {
+      "id": "sec-deriv-20",
+      "name": "其他化学原料",
+      "code": "801119",
+      "category": "申万三级行业",
+      "quadrant": "CHAOTIC",
+      "x": 65,
+      "y": -48,
+      "volume": 35.7,
+      "changePct": -1.19,
+      "ret5d": 3.7046760787711306,
+      "ret20d": 4.08,
+      "ret60d": 26.22,
+      "momentum": 68,
+      "acceleration": -2.14,
+      "hasBreakthrough": false,
+      "breakthroughDays": null,
+      "isOscillating": false,
+      "oscillationRange": null,
+      "ma20OffsetPct": -1.2,
+      "ma60OffsetPct": 6.2,
+      "safetyCushionPct": 1.5,
+      "currentPrice": 4740.04,
+      "alphaScore": 90.7,
+      "netInflow": 445,
+      "orderBookImbalance": 0.56,
+      "winRate": 63.0,
+      "cyqPeaks": [
+        {
+          "price": 3874.99,
+          "volume": 23,
+          "isPeak": false
+        },
+        {
+          "price": 4167.95,
+          "volume": 10,
+          "isPeak": false
+        },
+        {
+          "price": 4460.91,
+          "volume": 36,
+          "isPeak": true
+        },
+        {
+          "price": 4740.04,
+          "volume": 85,
+          "isCurrentPrice": true
+        },
+        {
+          "price": 4753.88,
+          "volume": 26,
+          "isPeak": false
+        },
+        {
+          "price": 5046.84,
+          "volume": 11,
+          "isPeak": false
+        }
+      ]
+    }
+  ]
+}
